@@ -3,11 +3,11 @@
   "compilerOptions": {
     // File Layout
     "rootDir": "./src",
-    "outFile": "./dist/bundle.js",
+    "outDir": "./dist",
 
     // Environment Settings
-    "module": "amd",
-    "target": "es6",
+    "module": "nodenext",
+    "target": "es2022",
     // "types": [],
 
     // JavaScript Support (From Tutorial)
@@ -32,9 +32,8 @@
     // "jsx": "react-jsx",
     "verbatimModuleSyntax": false,
     "experimentalDecorators": true,
-    "isolatedModules": false,
-    "moduleDetection": "legacy",
+    "isolatedModules": true,
+    "moduleDetection": "force",
     "skipLibCheck": true
-  },
-  "include": ["src/**/*"]
+  }
 }
